@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/icon-512.png" width="96" height="96" alt="ASign">
+  <img src="assets/icon-readme.png" width="256" height="256" alt="ASign">
 </p>
 
 # ASign App
