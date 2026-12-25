@@ -1,0 +1,13 @@
+.DS_Store
+*.ipa
+*.p12
+*.mobileprovision
+*.pem
+*.key
+.env
+.env.*
+website/data/keys.json
+**/keys.json
+**/certs/
+Payload/
+releases/
